@@ -1,0 +1,155 @@
+/* ----------- Basic Page Setup ----------- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://images.unsplash.com/photo-1586201375754-45aa0c02e475?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+  height: 100vh;
+  color: #fff;
+}
+
+/* ----------- Header & Navigation Bar ----------- */
+header {
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+}
+
+header img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+
+header h1 {
+  font-size: 22px;
+  margin-left: 10px;
+  color: #f5f5f5;
+}
+
+.nav-bar {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+}
+
+.nav-bar li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
+
+/* Pseudo class: hover */
+.nav-bar li a:hover {
+  background-color: #4CAF50;
+  color: #fff;
+}
+
+/* ----------- Landing Section ----------- */
+.landing {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding-top: 100px; /* Offset for navbar */
+}
+
+.landing h2 {
+  font-size: 40px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.landing p {
+  font-size: 18px;
+  max-width: 600px;
+  color: #eee;
+}
+
+/* ----------- Login Form ----------- */
+.login-box {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  width: 320px;
+}
+
+.login-box h3 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Pseudo class: focus */
+.login-box input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px #4CAF50;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Pseudo class: hover */
+.login-box button:hover {
+  background-color: #45a049;
+}
+
+/* ----------- Responsive Design ----------- */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .login-box {
+    width: 90%;
+  }
+}
